@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Stock Market Analysis</title>
+        <style>
+            @import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&display=swap");
+        </style>
+        <link rel="stylesheet" href="style.css" />
+        <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    </head>
+    <body>
+        <header>
+            <h1>Stock Market Analysis</h1>
+        </header>
+        <main id="container">
+            <div class="chart-details">
+                <div class="chart-container">
+                    <div>
+                        <canvas id="myChart"></canvas>
+                    </div>
+                    <div class="time-btn">
+                        <!-- <button data-period="1mo">1 month</button>
+                        <button data-period="3mo">3 month</button>
+                        <button data-period="1y">1 year</button>
+                        <button data-period="5y">5 years</button> -->
+                    </div>
+                </div>
+
+                <div class="description">
+                    <p id="summary">
+                        
+                    </p>
+                </div>
+            </div>
+            <div class="stock-list">
+                <ul class="stock-list-buttons">
+                    <!-- <li><button>AAPL</button><span>$bookvalue</span><span>profit</span></li>
+                    <li><button>MSFT</button><span>$bookvalue</span><span>profit</span></li>
+                    <li><button>GOOGL</button><span>$bookvalue</span><span>profit</span></li>
+                    <li><button>NFLX</button><span>$bookvalue</span><span>profit</span></li>
+                    <li><button>DSI</button><span>$bookvalue</span><span>profit</span></li>
+                    <li><button>AAPL</button><span>$bookvalue</span><span>profit</span></li>
+                    <li><button>AAPL</button><span>$bookvalue</span><span>profit</span></li>
+                    <li><button>AAPL</button><span>$bookvalue</span><span>profit</span></li>
+                    <li><button>AAPL</button><span>$bookvalue</span><span>profit</span></li>
+                    <li><button>AAPL</button><span>$bookvalue</span><span>profit</span></li> -->
+                </ul>
+            </div>
+        </main>
+        
+        <script type="module" src="script.js"></script>
+    </body>
+</html>
